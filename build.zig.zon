@@ -1,0 +1,21 @@
+.{
+    .name = .zig_web_parity,
+    .version = "0.1.0",
+    .fingerprint = 0xd9f1b6b6e8c7a0b0,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        .zig_test_support = .{
+            .url = "git+https://github.com/alogic0/zig-test-support.git#1b25dc273cea83967a177e72710b86df48d81205",
+            .hash = "test_support-0.2.0-WfGxyuRjAQAALZZXos2r9S3b1MPk_-w0RS97n_fHb4gJ",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        ".zigversion",
+        "src",
+        "testdata",
+        "README.md",
+        "LICENSE",
+    },
+}
